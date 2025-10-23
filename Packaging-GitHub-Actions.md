@@ -32,3 +32,16 @@ Example release-nuget.yml:
 1. Trigger: push to master
 1. runs-on: platform (e.g., windows-latest for multi-target)
 1. Calls a generic GitHub Action
+
+
+# Version Bumping
+To bump a MINOR or MAJOR version, the GitHub Action uses the GitVersion component:
+[GitVersion](https://gitversion.net/)
+You can include the following commands in your commit message:
+
+
+
+* `+semver: major` → increases MAJOR
+* `+semver: minor` → increases MINOR
+* `+semver: patch` → increases PATCH
+
