@@ -97,3 +97,35 @@ This would result in the next version being something like 1.4.0.
 Note: You’ll need to update the consuming packages to:
 
 `<PackageReference Include="Eii.ValueChain.Storage" Version="1.4.*-*"/>`
+
+# Add package sources
+Nuget packages can come from many different places.
+
+Where packages come from
+1. GitHub Packages (Official-EwE): all internal Eii.* packages are published to and restored from https://nuget.pkg.github.com/Official-EwE/index.json.
+1. Buf Schema Registry (BSR): BSR.* generated SDKs come from https://buf.build/gen/nuget/index.json.
+1. nuget.org: all other public dependencies.
+
+
+This is enforced via packageSourceMapping in NuGet.config:
+1. Eii.* → github-Official-EwE
+1. BSR.* → BSR
+1. Everything else → nuget.org
+
+The GitHub and BSR package sources are protected with secrets.
+
+The NuGet.config file in the solution describes what package sources to use. 
+It does not hold the secrets! So this file can be added to the Git repo.
+
+To install the (**PERSONAL**) passwords encrypted on Windows you can use the following CLI command:
+
+`dotnet nuget add source "https://nuget.pkg.github.com/Official-EwE/index.json" -n "github-Official-EwE" -u "<your-github-username>" -p "<your-PAT>"`
+
+This changes the mother of all NuGet.config files which is stored in `C:\Users\<user>\AppData\Roaming\NuGet`.
+The secrets in this file are encrypted.
+
+
+
+
+
+
