@@ -2,6 +2,6 @@ Welcome to the Ecopath-project wiki!
 
 ***
 
-[Coding guidelines](url)
+[Coding guidelines](Coding Guidelines)
 
-[NuGet packages](url)
+[NuGet packages](NuGet packages)
