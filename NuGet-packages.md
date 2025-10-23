@@ -78,14 +78,15 @@ You can include the following commands in your commit message:
 
 
 
-`+semver: major` → increases MAJOR
-`+semver: minor` → increases MINOR
-`+semver: patch` → increases PATCH
+* `+semver: major` → increases MAJOR
+* `+semver: minor` → increases MINOR
+* `+semver: patch` → increases PATCH
 
 If you only make backward-compatible changes, you only need to increase the PATCH version.
 No command is needed in the commit message for that.
 But if you want to bump the MINOR, include +semver: minor in your commit message.
 (This can be placed anywhere in the message.)
+
 Example:
 
 <img width="308" height="208" alt="image" src="https://github.com/user-attachments/assets/1ce55405-30e4-4d4e-80d9-ac965686ef23" />
