@@ -47,7 +47,7 @@ To bump a MINOR or MAJOR version, you can include the following commands in your
 
 If you only make backward-compatible changes, you only need to increase the PATCH version.
 No command is needed in the commit message for that.
-But if you want to bump the MINOR, include +semver: minor in your commit message.
+But if you want to bump the MINOR, include `+semver: minor` in your commit message.
 (This can be placed anywhere in the message.)
 
 Example:
