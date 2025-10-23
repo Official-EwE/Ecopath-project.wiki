@@ -35,21 +35,64 @@ When the MINOR or MAJOR version changes, the PATCH (and MINOR in case of a highe
 (Gaps in version numbers are allowed.)
 
 An example:
+
 <img width="189" height="416" alt="image" src="https://github.com/user-attachments/assets/ff6b71bb-e37d-4a55-8552-5280a28cb654" />
 
 
 # GitHub Actions
 Building, packaging, and pushing packages can be automated using GitHub Actions.
 I’ve created two actions that can be called from any project:
-📍 Eii.GithubActions Repository
+[Eii.GithubActions Repository](https://github.com/Official-EwE/Eii.GithubActions) 
 
 
-ReleaseNuGetPackageNet48Net80
-Uses windows-latest to create multi-target .NET Framework 4.8 / .NET 8.0 packages.
+* ReleaseNuGetPackageNet48Net80
+> Uses windows-latest to create multi-target .NET Framework 4.8 / .NET 8.0 packages.
 
 
-ReleaseNuGetPackageNet80
-Uses ubuntu-latest and can only build .NET 8.0 binaries.
+* ReleaseNuGetPackageNet80
+> Uses ubuntu-latest and can only build .NET 8.0 binaries.
 
 
 Example of a multi-target package:
+
+<img width="384" height="502" alt="image" src="https://github.com/user-attachments/assets/d055cb3f-ea1f-436c-abf0-561b5dcc7305" />
+
+The code to invoke the GitHub Action is located in the source repo, typically in a file like release-nuget.yml
+
+<img width="352" height="89" alt="image" src="https://github.com/user-attachments/assets/679d9e65-cb8e-4c15-b13e-16f1d25b3f36" />
+
+
+Example release-nuget.yml:
+
+<img width="555" height="165" alt="image" src="https://github.com/user-attachments/assets/eb729297-b06e-4468-8216-02282fcb8606" />
+
+
+1. Trigger: push to master
+1. runs-on: platform (e.g., windows-latest for multi-target)
+1. Calls a generic GitHub Action
+
+# Version Bumping
+o bump a MINOR or MAJOR version, the GitHub Action uses the GitVersion component:
+[GitVersion](https://gitversion.net/)
+You can include the following commands in your commit message:
+
+
+
+`+semver: major` → increases MAJOR
+`+semver: minor` → increases MINOR
+`+semver: patch` → increases PATCH
+
+If you only make backward-compatible changes, you only need to increase the PATCH version.
+No command is needed in the commit message for that.
+But if you want to bump the MINOR, include +semver: minor in your commit message.
+(This can be placed anywhere in the message.)
+Example:
+
+<img width="308" height="208" alt="image" src="https://github.com/user-attachments/assets/1ce55405-30e4-4d4e-80d9-ac965686ef23" />
+
+
+
+This would result in the next version being something like 1.4.0.
+Note: You’ll need to update the consuming packages to:
+
+`<PackageReference Include="Eii.ValueChain.Storage" Version="1.4.*-*"/>`
