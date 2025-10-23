@@ -1,4 +1,7 @@
 Welcome to the Ecopath-project wiki!
 
-Coding guidelines
-NuGet packages
+***
+
+[Coding guidelines](url)
+
+[NuGet packages](url)
