@@ -61,6 +61,21 @@ Note: You’ll need to update the consuming packages to:
 
 `<PackageReference Include="Eii.ValueChain.Storage" Version="1.4.*-*"/>`
 
+
+# Multi target packages
+A package can target different frameworks, like `net48;net8.0`
+
+<img width="384" height="502" alt="image" src="https://github.com/user-attachments/assets/d055cb3f-ea1f-436c-abf0-561b5dcc7305" />
+
+
+# Transitive packages
+When you add a package that references another package (which might in turn reference another package) you don't have to reference all packages. NuGet will figure out what other packages will be included: the "Transitive packages".
+
+In this example the EwECore package has a reference to the EwEPlugin package, that in turn uses the EwEUtils package.
+
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/688781d7-acfe-4613-a879-b3cd88810f02" />
+
+
 # Add package sources
 Nuget packages can come from many different places.
 
