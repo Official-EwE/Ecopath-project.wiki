@@ -1,0 +1,1 @@
+The proces of creating nuget packages is automated in a Github action that triggers when you merge a PR to the master branch
