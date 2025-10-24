@@ -79,6 +79,8 @@ In this example the EwECore package has a reference to the EwEPlugin package, th
 # Add package sources
 Nuget packages can come from many different places.
 
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/7251d4dd-866c-49f5-80c3-c85ff48f9092" />
+
 Where packages come from
 1. GitHub Packages (Official-EwE): all internal Eii.* packages are published to and restored from https://nuget.pkg.github.com/Official-EwE/index.json.
 1. Buf Schema Registry (BSR): BSR.* generated SDKs come from https://buf.build/gen/nuget/index.json.
@@ -90,6 +92,11 @@ This is enforced via packageSourceMapping in NuGet.config:
 1. BSR.* → BSR
 1. Everything else → nuget.org
 
+Example of a Nuget.config
+
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/9d12beaf-208d-45a3-b6c4-d1c3757fc44f" />
+
+## package source secrets
 The GitHub and BSR package sources are protected with secrets.
 
 The NuGet.config file in the solution describes what package sources to use. 
