@@ -94,7 +94,7 @@ This is enforced via packageSourceMapping in NuGet.config:
 
 Example of a Nuget.config
 
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/9d12beaf-208d-45a3-b6c4-d1c3757fc44f" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/cd7d28aa-7b98-4b76-af22-d3a7ad3aa6da" />
 
 ## package source secrets
 The GitHub and BSR package sources are protected with secrets.
