@@ -45,7 +45,7 @@ You can include the following commands in your commit message:
 * `+semver: minor` → increases MINOR
 * `+semver: patch` → increases PATCH
 
-# Build check GitHub Actions
+# Build check GitHub Action
 When a Pull Request is created, the branche is built to check for errors. When there are errors, the Pull Request cannot be merged.
 
 To enable this gate, you must add a branche protection Rule.
@@ -64,3 +64,4 @@ To enable this gate, you must add a branche protection Rule.
 
 Now, when a PR is created, a build is performed to check for errors. If there are errors, you can't merge the build.
 
+If you want to package the library, you can get the cached build artifacts.
