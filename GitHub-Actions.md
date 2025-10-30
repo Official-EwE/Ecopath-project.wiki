@@ -1,7 +1,7 @@
 The proces of creating nuget packages is automated in a Github action that triggers when you merge a PR to the master branch
 
 
-# GitHub Actions
+# Packaging GitHub Action
 Building, packaging, and pushing packages can be automated using GitHub Actions.
 I’ve created two actions that can be called from any project:
 [Eii.GithubActions Repository](https://github.com/Official-EwE/Eii.GithubActions) 
@@ -44,4 +44,23 @@ You can include the following commands in your commit message:
 * `+semver: major` → increases MAJOR
 * `+semver: minor` → increases MINOR
 * `+semver: patch` → increases PATCH
+
+# Build check GitHub Actions
+When a Pull Request is created, the branche is built to check for errors. When there are errors, the Pull Request cannot be merged.
+
+To enable this gate, you must add a branche protection Rule.
+* Open the repo
+* click on 'Settings'
+* click on 'Branches'
+* the Branch name pattern must be 'master'
+* (The 'Require a pull request before merging' will be checked to prevent merging to 'master' without a PR.)
+* Place a check at 'Require status checks to pass before merging'
+* Place a check at 'Require branches to be up to date before merging'
+* In the 'Search for status checks...' type 'build' and click on the 'build' github action
+
+
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/b844c12f-3623-4a01-816a-74e79fe403c4" />
+
+
+Now, when a PR is created, a build is performed to check for errors. If there are errors, you can't merge the build.
 
