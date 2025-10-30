@@ -64,4 +64,8 @@ To enable this gate, you must add a branche protection Rule.
 
 Now, when a PR is created, a build is performed to check for errors. If there are errors, you can't merge the build.
 
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/92e2f80c-e868-4ee9-8f6e-0123db7ff2db" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/4582ff89-5f24-4220-abc5-3cf8812cb677" />
+
+
 If you want to package the library, you can get the cached build artifacts.
