@@ -8,6 +8,8 @@ For now, we follow a **'trunk based development'** strategy, meaning that all ne
 
 Long lived feature branches are discouraged. If you need to work on a large feature, please create a feature branch from master, and regularly merge master into your feature branch to keep it up to date.
 
-## Git Basic workflow
+## Git Visual Studio integration
+When you use Visual Studio for software development on Ecopath with Ecosim you don't need to install Git separately. You can do everything from within your confortable IDE.
+
 - [Video with Git Basic workflow](https://app.screencastify.com/watch/jpHGMHPxqZtYkI4jm6TE)
-- [Oops.... I changed the master branch](https://app.screencastify.com/watch/W9ByvAmQHzDmr3jum0cv)
+- [Video Oops.... I changed the master branch](https://app.screencastify.com/watch/W9ByvAmQHzDmr3jum0cv)
