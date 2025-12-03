@@ -96,15 +96,33 @@ Example of a Nuget.config
 
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/cd7d28aa-7b98-4b76-af22-d3a7ad3aa6da" />
 
-## package source secrets
+## Getting BSR password
+To access the BSR Package source you have to be able to log in to [BSR](https://buf.build/explore).
+It's easiest to log in with your GitHub account:
+
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/b4bcd6d8-a62c-4cb4-bf4d-9bc3c915bf0e" />
+
+Then go to the [Grpc SDK page](https://buf.build/surimi/surimi-protocol/sdks/main:grpc/csharp)
+
+Enter a descriptive name and click Create:
+
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/3f63b0d0-7fe8-495d-854d-f380c6d34582" />
+
+Copy the Username and the ClearPassword:
+
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/618c7220-6ab9-4aad-b37b-0e629e9c8a36" />
+
+You now can use that password to ad to your nuget.config:
+
+## Adding package source secrets to youe PC
 The GitHub and BSR package sources are protected with secrets.
 
 The NuGet.config file in the solution describes what package sources to use. 
 It does not hold the secrets! So this file can be added to the Git repo.
 
 To install the (**PERSONAL**) passwords encrypted on Windows you can use the following CLI command:
-
-`dotnet nuget add source "https://nuget.pkg.github.com/Official-EwE/index.json" -n "github-Official-EwE" -u "<your-github-username>" -p "<your-PAT>"`
+- github-Official-EwE: `dotnet nuget add source "https://nuget.pkg.github.com/Official-EwE/index.json" -n "github-Official-EwE" -u "<your-github-username>" -p "<your-PAT>"`
+- BSR: `dotnet nuget add source "https://buf.build/gen/nuget/index.json" -n "BSR" -u "<your-github-username>" -p "<your-BSR-Password>"`
 
 This changes the mother of all NuGet.config files which is stored in `C:\Users\<user>\AppData\Roaming\NuGet`.
 The secrets in this file are encrypted.
