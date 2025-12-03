@@ -114,7 +114,7 @@ Copy the Username and the ClearPassword:
 
 You now can use that password to ad to your nuget.config:
 
-## Adding package source secrets to youe PC
+## Adding package source secrets to your PC
 The GitHub and BSR package sources are protected with secrets.
 
 The NuGet.config file in the solution describes what package sources to use. 
