@@ -8,4 +8,4 @@ Welcome to the Ecopath-project wiki!
 
 [NuGet packages](NuGet-packages)
 
-[Packaging GitHub Actions](NuGet-packages)
+[Packaging GitHub Actions](GitHub-Actions)
