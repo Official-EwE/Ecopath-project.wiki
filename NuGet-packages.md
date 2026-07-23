@@ -120,7 +120,7 @@ The GitHub and BSR package sources are protected with secrets.
 The NuGet.config file in the solution describes what package sources to use. 
 It does not hold the secrets! So this file can be added to the Git repo.
 
-To install the (**PERSONAL**) passwords encrypted on Windows you can use the following CLI command:
+To install the (**PERSONAL**) passwords encrypted on Windows, you must first remove them from `C:\Users\<user>\AppData\Roaming\NuGet`. Then you can use the following CLI command:
 - github-Official-EwE: `dotnet nuget add source "https://nuget.pkg.github.com/Official-EwE/index.json" -n "github-Official-EwE" -u "<your-github-username>" -p "<your-PAT>"`
 - BSR: `dotnet nuget add source "https://buf.build/gen/nuget/index.json" -n "BSR" -u "<your-github-username>" -p "<your-BSR-Password>"`
 
