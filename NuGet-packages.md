@@ -20,17 +20,12 @@ More about package dependency resolution at [learn.microsoft.com/en-us/nuget/con
 To avoid having to update the consuming packages with a new package reference (e.g., from 1.0.4 to 1.0.5), you can use a wildcard.
 Example:
 
-`<PackageReference Include="Your.Package.Name" Version="1.0.*-*"/>`
+`<PackageReference Include="Your.Package.Name" Version="1.0.*"/>`
 
-<img width="502" height="107" alt="image" src="https://github.com/user-attachments/assets/2e8ee606-6091-4ae9-9b96-3af7960a79b9" />
+<img width="615" height="109" alt="image" src="https://github.com/user-attachments/assets/183648ab-de11-4f46-b992-ad9c98c0ff45" />
 
-Here, `*-*` means the latest PATCH version and any prerelease tags will be used.
-Examples of prerelease tags:
+Here, `*` means the latest PATCH version will be used.
 
-1.0.32-2
-1.0.0-alpha
-
-We probably don’t need to use prerelease tags for now.
 When the MINOR or MAJOR version changes, the PATCH (and MINOR in case of a higher MAJOR) resets to 0.
 (Gaps in version numbers are allowed.)
 
