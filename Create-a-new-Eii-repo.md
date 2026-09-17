@@ -3,8 +3,8 @@ To create a new Eii repo you can use a repo template.
 # Windows or Linux
 First, decide if the package has to run on Linux only, or has to be compiled for Windows and Linux
 
-* The TemplateRepoWindowsEii is a template that produces a Nuget package for .net48 and .net10.0.
-* The TemplateRepoUbuntuEii is a template that produces a Nuget package for .net10.0.
+* The `TemplateRepoWindowsEii` is a template that produces a Nuget package for .net48 and .net10.0.
+* The `TemplateRepoUbuntuEii` is a template that produces a Nuget package for .net10.0.
 
 
 # create the repo
