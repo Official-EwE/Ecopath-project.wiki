@@ -2,30 +2,30 @@ To create a new Eii repo you can use a repo template.
 
 The TemplateRepoWindowsEii is a template that produces a Nuget package for .net48 and .net10.0.
 # First create the repo
-
-<img width="689" height="868" alt="image" src="https://github.com/user-attachments/assets/c3de7a02-3a3b-4300-aa6d-d45f5d81d352" />
+You probably want to add a "Eii" prefix to the name
+<img width="726" height="871" alt="image" src="https://github.com/user-attachments/assets/f1f05d4b-50bd-4c03-bbd2-6482c782f987" />
 
 
 # Then clone the created repo
 Copy the web URL
-<img width="826" height="425" alt="image" src="https://github.com/user-attachments/assets/214946a6-20e2-414a-b80a-31df63d34098" />
+<img width="788" height="553" alt="image" src="https://github.com/user-attachments/assets/76b0e501-0812-4356-9f0f-6841675d9537" />
 
 
 Start Visual Studio 2026 and select "Clone a repository"
 
-<img width="655" height="389" alt="image" src="https://github.com/user-attachments/assets/ab22edd8-7e7a-4f70-89e2-880aa145e4f0" />
+<img width="667" height="400" alt="image" src="https://github.com/user-attachments/assets/1db1a565-2af9-4e6e-8fea-7c1784ed907f" />
 
 # Rename every TemplateRepoWindowsEii 
 
 After the solution is cloned, close the Visual Studio.
 
-Rename every instance of "TemplateRepoWindowsEii" to the name of your repo. In this case "TestWindowsRepo".
+Rename every instance of "TemplateRepoWindowsEii" to the name of your repo. In this case "Eii.TestWindowsRepo".
 
 * Rename the TemplateRepoWindowsEii.slnx file
 * Rename the TemplateRepoWindowsEii subdirectory
-* Open the TestWindowsRepo.slnx file in a text editor and replace every "TemplateRepoWindowsEii" with "TestWindowsRepo"
+* Open the TestWindowsRepo.slnx file in a text editor and replace every "TemplateRepoWindowsEii" with "Eii.TestWindowsRepo"
 * Rename the TestWindowsRepo/TemplateRepoWindowsEii.csproj file
-* Open the TestWindowsRepo.csproj file in a text editor and replace every "TemplateRepoWindowsEii" with "TestWindowsRepo"
+* Open the TestWindowsRepo.csproj file in a text editor and replace every "TemplateRepoWindowsEii" with "Eii.TestWindowsRepo"
 * Remove or rename the class.cs file
 
 
