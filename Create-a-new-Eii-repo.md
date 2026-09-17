@@ -27,13 +27,13 @@ Start Visual Studio 2026 and select "Clone a repository"
 
 After the solution is cloned, close the Visual Studio.
 
-Rename every instance of "TemplateRepoWindowsEii" to the name of your repo. In this case "Eii.TestWindowsRepo".
+Rename every instance of "TemplateRepoWindowsEii" to the name of your repo. In this case "Eii.TestRepo".
 
 * Rename the TemplateRepoWindowsEii.slnx file
 * Rename the TemplateRepoWindowsEii subdirectory
-* Open the TestWindowsRepo.slnx file in a text editor and replace every "TemplateRepoWindowsEii" with "Eii.TestWindowsRepo"
+* Open the TestWindowsRepo.slnx file in a text editor and replace every "TemplateRepoWindowsEii" with "Eii.TestRepo"
 * Rename the TestWindowsRepo/TemplateRepoWindowsEii.csproj file
-* Open the TestWindowsRepo.csproj file in a text editor and replace every "TemplateRepoWindowsEii" with "Eii.TestWindowsRepo"
+* Open the TestWindowsRepo.csproj file in a text editor and replace every "TemplateRepoWindowsEii" with "Eii.TestRepo"
 * Remove or rename the class.cs file
 
 
