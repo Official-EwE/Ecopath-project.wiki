@@ -26,6 +26,7 @@ Rename every instance of "TemplateRepoWindowsEii" to the name of your repo. In t
 * Open the TestWindowsRepo.slnx file in a text editor and replace every "TemplateRepoWindowsEii" with "TestWindowsRepo"
 * Rename the TestWindowsRepo/TemplateRepoWindowsEii.csproj file
 * Open the TestWindowsRepo.csproj file in a text editor and replace every "TemplateRepoWindowsEii" with "TestWindowsRepo"
+* Remove or rename the class.cs file
 
 
 
