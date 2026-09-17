@@ -8,7 +8,9 @@ First, decide if the package has to run on Linux only, or has to be compiled for
 
 
 # create the repo
-You probably want to add a "Eii" prefix to the name
+You probably want to add a "Eii" prefix to the name.
+
+**And select the correct template!!**
 <img width="726" height="871" alt="image" src="https://github.com/user-attachments/assets/f1f05d4b-50bd-4c03-bbd2-6482c782f987" />
 
 
