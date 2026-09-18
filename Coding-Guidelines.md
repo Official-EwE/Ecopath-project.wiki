@@ -10,7 +10,7 @@ When creating new repos, use the same name for:
 * the `.snk` file
 * The RootNamespace
 
-In this way this is all very predictable, consistant and unique.
+In this way it is all predictable, consistant, unique and therefore maintainable.
 
 Ecopath packages start with `Eii.`
 For example: 
