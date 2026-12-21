@@ -122,6 +122,8 @@ To install the (**PERSONAL**) passwords encrypted on Windows, you must first rem
 This changes the mother of all NuGet.config files which is stored in `C:\Users\<user>\AppData\Roaming\NuGet`.
 The secrets in this file are encrypted.
 
+**Note that GitHub Packages still requires a Personal Access Token (classic) with at least read:packages permissions. Fine-grained PATs are unsupported** 
+
 **Note that a PAT can only be used on one computer; if you use multiple machines, each will need to have their own unique PAT installed**
 
 
