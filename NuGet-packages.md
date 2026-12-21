@@ -126,8 +126,9 @@ The secrets in this file are encrypted.
 
 **Note that a PAT can only be used on one computer; if you use multiple machines, each will need to have their own unique PAT installed**
 
+## Troubleshooting
 
-
+If Visual Studio displays a NuGet Package Source Authentication dialogue, enter your GitHub username and use your PAT as the password. If authentication fails, verify that your PAT has the required permissions
 
 
 
